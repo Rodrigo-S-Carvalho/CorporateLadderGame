@@ -2,17 +2,17 @@
 
 [Português (Brasil)](README.pt-BR.md) | [English](README.md)
 
-**Criado por:** Rodrigo Carvalho 
-**Plataforma:** Unity  
-**Versão atual:** 1.0  
-**Criado em:** 23/11/2026  
+**Criado por:** Rodrigo Carvalho
+**Plataforma:** Unity
+**Versão atual:** 1.0
+**Criado em:** 23/11/2026
 **Estilo:** Jump and run (platformer) / Satírico-narrativo
 
 ---
 
 ## Sobre o Jogo
 
-Escada Corporativa é um jogo 2D que mistura elementos de platformer com uma história guiada. O tema, como o nome sugere, é o mundo corporativo e o ambiente de trabalho. O jogo utiliza generalizações corporativas de forma satírica, mas sua narrativa principal é inspirada nos atuais eventos que vêm mudando o mundo do trabalho no século XXI.
+Escada Corporativa (Corporate Ladder) é um jogo 2D que mistura elementos de platformer com uma história guiada. O tema, como o nome sugere, é o mundo corporativo e o ambiente de trabalho. O jogo utiliza generalizações corporativas de forma satírica, mas sua narrativa principal é inspirada nos atuais eventos que vêm mudando o mundo do trabalho no século XXI.
 
 ## Mecânica de Jogo
 
@@ -24,9 +24,10 @@ O jogo não tem game over, mas você pode falhar nas missões e ter de recomeça
 
 ## Como Executar
 
-1. Abra a pasta `CORPORATE LADDER GAME`.
-2. Dentro dela, encontre e execute o arquivo `Escada Corporativa.exe`.
-3. Para encerrar o jogo antes do fim do último nível, use o atalho `ALT+F4`.
+1. Baixe o arquivo ZIP chamado `Corporate Ladder Game for Windows`.
+2. Extraia o conteúdo dele onde quiser no seu computador com Windows.
+3. Dentro da pasta extraída, encontre e execute o arquivo `Escada Corporativa.exe`.
+4. Para encerrar o jogo antes do fim do último nível, use o atalho `ALT+F4`.
 
 ## Screenshots
 
