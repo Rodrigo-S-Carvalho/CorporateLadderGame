@@ -1,10 +1,10 @@
 # Escada Corporativa (Corporate Ladder)
 [English](README.md) | [Português (Brasil)](README.pt-BR.md)
 
-**Created by:** Rodrigo Carvalho
-**Platform:** Unity
-**Current version:** 1.0
-**Created on:** 23/11/2026
+**Created by:** Rodrigo Carvalho  
+**Platform:** Unity  
+**Current version:** 1.0  
+**Created on:** 23/11/2026  
 **Style:** Jump and run (platformer) / Satirical-narrative
 
 ---
