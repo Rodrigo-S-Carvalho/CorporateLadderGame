@@ -1,10 +1,10 @@
 # Escada Corporativa (Corporate Ladder)
 [English](README.md) | [Português (Brasil)](README.pt-BR.md)
 
-**Created by:** Rodrigo Carvalho 
-**Platform:** Unity  
-**Current version:** 1.0  
-**Created on:** 23/11/2026  
+**Created by:** Rodrigo Carvalho
+**Platform:** Unity
+**Current version:** 1.0
+**Created on:** 23/11/2026
 **Style:** Jump and run (platformer) / Satirical-narrative
 
 ---
@@ -23,9 +23,10 @@ The game has no game over, but you can fail missions and have to restart the who
 
 ## How to Run
 
-1. Open the `CORPORATE LADDER GAME` folder.
-2. Inside it, find and run the `Escada Corporativa.exe` file.
-3. To quit the game before the end of the final level, use the `ALT+F4` shortcut.
+1. Download the `Corporate Ladder Game for Windows` ZIP file.
+2. Extract its content anywhere you want in your Windows computer.
+3. Inside extracted folder, find and run the `Escada Corporativa.exe` file.
+4. To quit the game before the end of the final level, use the `ALT+F4` shortcut.
 
 ## Screenshots
 
