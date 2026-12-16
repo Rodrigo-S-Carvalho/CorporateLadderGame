@@ -1,4 +1,5 @@
 # Escada Corporativa (Corporate Ladder)
+
 [Português (Brasil)](README.pt-BR.md) | [English](README.md)
 
 **Criado por:** Rodrigo Carvalho 
