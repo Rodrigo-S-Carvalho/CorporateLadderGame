@@ -2,10 +2,10 @@
 
 [Português (Brasil)](README.pt-BR.md) | [English](README.md)
 
-**Criado por:** Rodrigo Carvalho
-**Plataforma:** Unity
-**Versão atual:** 1.0
-**Criado em:** 23/11/2026
+**Criado por:** Rodrigo Carvalho  
+**Plataforma:** Unity  
+**Versão atual:** 1.0  
+**Criado em:** 23/11/2026  
 **Estilo:** Jump and run (platformer) / Satírico-narrativo
 
 ---
